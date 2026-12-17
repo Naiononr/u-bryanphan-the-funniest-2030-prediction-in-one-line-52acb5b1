@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Revision one: the waiter line carries the whole prediction.
+# Revision two: wholesome, realistic, and the bug survives 2030.
 # The Funniest 2030 Prediction in One Line — make.fun entry by @nai-one.
 # The program holds a small field of original candidate texts, grades
 # each one against the contest's published brief (required elements,
