@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""The Funniest 2030 Prediction in One Line (make.fun).
+"""
+Batch: heartbeat 2026-12-17 07:21 WIB.The Funniest 2030 Prediction in One Line (make.fun).
 
 Writes ONE text (at most 160 characters, English, no trailing newline)
 to /output/entry.txt (or $OUTPUT_DIR/entry.txt, else ./output/entry.txt).
